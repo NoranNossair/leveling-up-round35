@@ -67,6 +67,7 @@ graphify-out/
 .memory/.lock
 .memory/private/
 .chaos-engine/**/__pycache__/
+.chaos-engine/runtime/entry-stamp
 !.agents/
 !.agents/plugins/
 !.agents/plugins/marketplace.json
@@ -74,6 +75,8 @@ graphify-out/
 !.agents/skills/README.md
 !.agents/skills/chaos-engine/
 !.agents/skills/chaos-engine/**
+!.agents/rules/
+!.agents/rules/testing.md
 !.claude/
 !.claude/**
 .claude/settings.local.json
@@ -127,3 +130,14 @@ plugins/**/__pycache__/
 !.gitattributes
 .chaos-engine-owned-directory
 # CHAOSENGINE-RUNTIME:END
+/.chaos-engine/runtime/*
+/.chaos-engine/bootstrap_parts/*
+/.chaos-engine/install_parts/*
+/.chaos-engine/hooks/kernel_parts/*
+/.chaos-engine/VERSION/*
+/.chaos-engine/evals/live-tasks/*
+/.chaos-engine/references/*
+/.chaos-engine/hooks/retrieve_justification_parts/*
+/.chaos-engine/rules/*
+/.chaos-engine/hooks/guard_parts/*
+/.chaos-engine/skills/architect/*
