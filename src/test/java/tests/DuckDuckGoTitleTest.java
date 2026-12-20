@@ -15,8 +15,10 @@ public class DuckDuckGoTitleTest {
     }
 
     @Test
-    public void pageTitleIsGoogle() {
-        Assert.assertEquals(chrome.navigateToDuckDuckGo().title(), "Google");
+    public void pageTitleIsDuckDuckGo() {
+        Assert.assertEquals(
+                chrome.navigateToDuckDuckGo().title(),
+                "DuckDuckGo - Protection. Privacy. Peace of mind.");
     }
 
     @AfterMethod(alwaysRun = true)
