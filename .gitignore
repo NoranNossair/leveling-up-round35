@@ -141,3 +141,18 @@ plugins/**/__pycache__/
 /.chaos-engine/rules/*
 /.chaos-engine/hooks/guard_parts/*
 /.chaos-engine/skills/architect/*
+# Local AI assistants, memory, and agent configs
+.agents/
+.claude/
+.claude-plugin/
+.codex/
+.cursor/
+.gemini/
+.grok/
+.memory/
+.opencode/
+.mcp.json
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+mempalace.yaml
